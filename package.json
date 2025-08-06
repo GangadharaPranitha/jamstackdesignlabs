@@ -1,0 +1,14 @@
+{
+  "name": "task2",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js && vite build",
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "nunjucks": "^3.2.4",
+    "fs-extra": "^11.1.1",
+    "vite": "^6.3.5"
+  }
+}
