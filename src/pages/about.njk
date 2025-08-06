@@ -1,0 +1,31 @@
+{% extends "layouts/base.njk" %}
+{% set title = "About - DesignLabs" %}
+
+{% block content %}
+
+<!-- Navbar -->
+  <nav class="navbar navbar-dark bg-dark px-4">
+    <a class="navbar-brand" href="index.html">← Back to Home</a>
+  </nav>
+
+  <!-- About Content -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">About DesignLabs</h2>
+      <p class="lead text-center">
+        DesignLabs is a modern, responsive front-end layout built with Bootstrap 5. Our mission is to create elegant and user-friendly web experiences that are optimized across all devices.
+      </p>
+      <hr>
+      <h4 class="mt-5">What We Do</h4>
+      <ul>
+        <li>Responsive Web Development</li>
+        <li>UI/UX Prototyping</li>
+        <li>Performance Optimization</li>
+        <li>SEO-Friendly HTML5 Markup</li>
+      </ul>
+      <h4 class="mt-4">Technology Stack</h4>
+      <p>HTML5, CSS3, Bootstrap 5, JavaScript</p>
+    </div>
+  </section>
+
+{% endblock %}
